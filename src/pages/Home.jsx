@@ -34,25 +34,29 @@ export default function Home() {
       title: 'Construction',
       desc: 'As a trusted main contractor, we focus on quality, transparency, and reliable delivery. Our team works closely with clients to ensure every project is completed safely and on time.',
       link: '/services/construction',
-      category: 'construction'
+      category: 'construction',
+      index: 105
     },
     {
       title: 'Payroll and HR Solutions',
       desc: 'Handle payroll and HR administration so you can focus on running your business. From accurate payroll processing and compliance to contracts and ongoing support.',
       link: '/services/payroll-hr',
-      category: 'payroll'
+      category: 'payroll',
+      index: 107
     },
     {
       title: 'Cleaning Services',
       desc: 'We recognise that effective cleaning management plays a critical role in upholding quality standards, supporting day-to-day operations, and ensuring a safe environment.',
       link: '/services/cleaning',
-      category: 'cleaning'
+      category: 'cleaning',
+      index: 109
     },
     {
       title: 'Facilities Management',
       desc: 'We provide dependable, cost-efficient facilities management services that support seamless operations, ensure compliance, and maintain safe, well-presented spaces.',
       link: '/services/facilities-management',
-      category: 'facilities'
+      category: 'facilities',
+      index: 111
     }
   ];
 
@@ -200,7 +204,7 @@ export default function Home() {
               <ScrollReveal key={idx} delay={idx * 100}>
                 <div className="card service-card">
                   <div className="service-card-image">
-                    <DecorativeImage category={serv.category} title={serv.title} index={idx + 4} aspectRatio="16/10" />
+                    <DecorativeImage category={serv.category} title={serv.title} index={serv.index} aspectRatio="16/10" />
                   </div>
                   <div className="service-card-content">
                     <h3 className="service-title">{serv.title}</h3>

@@ -27,7 +27,7 @@ export default function Footer() {
               <li><Link to="/">Homepage</Link></li>
               <li><Link to="/about">About Us</Link></li>
               <li><Link to="/services/construction">Our Services</Link></li>
-              <li><Link to="/about">Recruitment</Link></li>
+              
               <li><Link to="/contact">Contact Us</Link></li>
             </ul>
           </div>

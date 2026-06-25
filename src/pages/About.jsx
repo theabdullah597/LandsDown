@@ -31,12 +31,6 @@ export default function About() {
     }
   ];
 
-  const team = [
-    { name: 'Sarah Sterling', role: 'Managing Director', index: 1 },
-    { name: 'James Henderson', role: 'Head of Construction Placements', index: 2 },
-    { name: 'Elena Rostova', role: 'Client Relations & Compliance Manager', index: 3 },
-    { name: 'Marcus Sterling', role: 'Finance & Payroll Director', index: 4 }
-  ];
 
   const trustReasons = [
     {
@@ -225,32 +219,6 @@ export default function About() {
         </div>
       </section>
 
-      {/* Team Section */}
-      <section className="team-section section">
-        <div className="container">
-          <div className="section-header text-center">
-            <ScrollReveal>
-              <span className="section-tag">The Specialists</span>
-              <h2 className="section-title">Our Leadership Team</h2>
-            </ScrollReveal>
-          </div>
-          <div className="team-grid">
-            {team.map((member, idx) => (
-              <ScrollReveal key={idx} delay={idx * 100}>
-                <div className="card team-card">
-                  <div className="team-image-placeholder">
-                    <DecorativeImage category="team" title={member.name} index={member.index + 10} aspectRatio="1/1" />
-                  </div>
-                  <div className="team-info">
-                    <h3 className="team-member-name">{member.name}</h3>
-                    <span className="team-member-role">{member.role}</span>
-                  </div>
-                </div>
-              </ScrollReveal>
-            ))}
-          </div>
-        </div>
-      </section>
 
       {/* CTA Banner */}
       <section className="cta-banner-section section">

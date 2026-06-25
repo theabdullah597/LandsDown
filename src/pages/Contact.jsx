@@ -262,18 +262,6 @@ export default function Contact() {
               </div>
             </ScrollReveal>
 
-            {/* Business Hours */}
-            <ScrollReveal delay={150}>
-              <div className="card hours-card">
-                <h3 className="info-section-title">Business Hours</h3>
-                <ul className="hours-list">
-                  <li><span>Monday - Friday</span> <span>08:00 - 18:00</span></li>
-                  <li><span>Saturday</span> <span>09:00 - 14:00</span></li>
-                  <li><span>Sunday</span> <span>Closed</span></li>
-                  <li className="emergency-hours"><span>Emergency Dispatch</span> <span>24 Hours / 7 Days</span></li>
-                </ul>
-              </div>
-            </ScrollReveal>
 
             {/* FAQ Sidebar */}
             <ScrollReveal delay={200}>

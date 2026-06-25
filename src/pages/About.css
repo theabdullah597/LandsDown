@@ -256,9 +256,39 @@
   flex-direction: column;
 }
 
-.team-image-placeholder {
-  overflow: hidden;
-  border-bottom: 1px solid var(--border-color);
+.team-monogram-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 0 20px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  background: radial-gradient(circle at center, rgba(13, 17, 34, 0.6) 0%, rgba(7, 9, 19, 0) 70%);
+}
+
+.team-monogram {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  border: 1.5px solid var(--primary-color);
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.1) 0%, rgba(13, 17, 34, 0.8) 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 600;
+  color: var(--primary-color);
+  text-shadow: 0 0 10px rgba(212, 175, 55, 0.3);
+  letter-spacing: 1px;
+  box-shadow: inset 0 0 15px rgba(212, 175, 55, 0.1), 0 8px 24px rgba(0, 0, 0, 0.3);
+  transition: var(--transition-smooth);
+}
+
+.team-card:hover .team-monogram {
+  transform: scale(1.08) rotate(3deg);
+  border-color: var(--text-main);
+  color: var(--text-main);
+  text-shadow: 0 0 15px var(--text-main);
 }
 
 .team-info {
