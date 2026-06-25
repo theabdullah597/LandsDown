@@ -1,0 +1,19 @@
+/* Cleaning Sector specific styles */
+
+.cleaning-pages .check-icon {
+  color: var(--success-color);
+}
+
+/* Share construction-like grid styles */
+.cleaning-pages .sector-services-grid,
+.construction-pages .sector-services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+@media (max-width: 992px) {
+  .cleaning-pages .sector-services-grid {
+    grid-template-columns: 1fr;
+  }
+}

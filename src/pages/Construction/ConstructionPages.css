@@ -1,0 +1,245 @@
+/* Sector Landing Styles */
+.sector-hero-section {
+  padding-top: 180px;
+  background: linear-gradient(180deg, rgba(13, 17, 34, 0.4) 0%, rgba(7, 9, 19, 0) 100%);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.05);
+}
+
+.sector-services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.sub-service-card {
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.sub-service-image {
+  overflow: hidden;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.sub-service-content {
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  flex-grow: 1;
+}
+
+.sub-service-title {
+  font-size: 20px;
+  color: var(--text-main);
+}
+
+.sub-service-desc {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  flex-grow: 1;
+}
+
+/* Benefits Checklist */
+.benefits-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+  background: rgba(13, 17, 34, 0.3);
+  border-top: 1px solid rgba(212, 175, 55, 0.05);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.05);
+}
+
+.benefits-intro-text {
+  font-size: 15px;
+  margin-top: 15px;
+  margin-bottom: 25px;
+}
+
+.benefits-checklist {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.benefits-checklist li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14.5px;
+  color: var(--text-secondary);
+}
+
+.check-icon {
+  flex-shrink: 0;
+}
+
+/* Gallery Grid */
+.project-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.gallery-card {
+  padding: 0;
+}
+
+.gallery-image {
+  overflow: hidden;
+}
+
+.gallery-info {
+  padding: 15px 20px;
+}
+
+.gallery-info h4 {
+  font-size: 14px;
+  color: var(--text-main);
+  margin-bottom: 4px;
+}
+
+.gallery-loc {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--primary-color);
+  text-transform: uppercase;
+}
+
+/* Sub-service Detail Pages */
+.detail-banner-section {
+  padding-top: 180px;
+  background: linear-gradient(180deg, rgba(13, 17, 34, 0.4) 0%, rgba(7, 9, 19, 0) 100%);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.05);
+}
+
+.detail-banner-title {
+  font-size: 44px;
+  margin-top: 10px;
+  margin-bottom: 15px;
+}
+
+.detail-banner-subtitle {
+  font-size: 16.5px;
+  color: var(--text-secondary);
+  max-width: 800px;
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 60px;
+  align-items: start;
+}
+
+.detail-section-title {
+  font-size: 26px;
+  margin-bottom: 15px;
+}
+
+.detail-main-text p {
+  font-size: 15px;
+  line-height: 1.75;
+  color: var(--text-secondary);
+  margin-bottom: 25px;
+}
+
+.detail-sub-title {
+  font-size: 18px;
+  color: var(--primary-color);
+  margin-top: 25px;
+  margin-bottom: 12px;
+}
+
+.detail-actions {
+  display: flex;
+  gap: 20px;
+  margin-top: 40px;
+}
+
+/* Detailed Collage Layout with 5 images */
+.detail-visual-collage {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  position: sticky;
+  top: 110px;
+}
+
+.collage-header-title {
+  font-family: var(--font-display);
+  font-size: 15px;
+  color: var(--primary-color);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.collage-header-desc {
+  font-size: 12px;
+  color: var(--text-muted);
+  line-height: 1.4;
+  margin-bottom: 15px;
+}
+
+.collage-grid-5 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.collage-item.item-1 {
+  grid-column: 1 / 3;
+}
+
+.collage-item {
+  border-radius: 4px;
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  transition: var(--transition-smooth);
+}
+
+.collage-item:hover {
+  transform: scale(1.02);
+  border-color: var(--primary-color);
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.15);
+}
+
+/* Responsive Queries */
+@media (max-width: 992px) {
+  .sector-services-grid {
+    grid-template-columns: 1fr;
+  }
+  .benefits-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .project-gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .detail-grid {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+  .detail-visual-collage {
+    position: static;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 576px) {
+  .detail-banner-title {
+    font-size: 32px;
+  }
+  .project-gallery-grid {
+    grid-template-columns: 1fr;
+  }
+  .detail-actions {
+    flex-direction: column;
+    gap: 12px;
+  }
+}

@@ -1,0 +1,40 @@
+/* Sector Landing Styles */
+.compliance-features-section {
+  padding: 40px 0;
+}
+
+.compliance-features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.compliance-card {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  min-height: 200px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-navy);
+  border-radius: 4px;
+}
+
+.compliance-card-title {
+  font-size: 18px;
+  color: var(--primary-color);
+  font-family: var(--font-display);
+}
+
+.compliance-card-desc {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+/* Responsive Queries */
+@media (max-width: 992px) {
+  .compliance-features-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
