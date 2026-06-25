@@ -51,7 +51,7 @@ export default function About() {
     <div className="about-page">
       {/* About Banner */}
       <header className="about-banner-section section">
-        <div className="container text-center">
+        <div className="container">
           <ScrollReveal>
             <span className="section-tag">Empowering Organizations</span>
             <h1 className="about-banner-title">Our Story & Expertise</h1>

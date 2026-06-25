@@ -100,7 +100,7 @@ export default function Contact() {
     <div className="contact-page">
       {/* Contact Hero */}
       <header className="contact-hero section">
-        <div className="container text-center">
+        <div className="container">
           <ScrollReveal>
             <span className="section-tag">Get In Touch</span>
             <h1 className="contact-title">Connect with Our Specialists</h1>
@@ -284,25 +284,6 @@ export default function Contact() {
             </ScrollReveal>
 
           </div>
-        </div>
-      </section>
-
-      {/* Google Map Placeholder */}
-      <section className="map-section section">
-        <div className="container">
-          <ScrollReveal>
-            <div className="card map-placeholder-card">
-              <div className="map-grid-pattern"></div>
-              <div className="map-content">
-                <div className="map-pin-icon">
-                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--primary-color)" strokeWidth="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                </div>
-                <h3>Landsdown Recruitment Headquarters</h3>
-                <p>London Office & Dispatch Center, United Kingdom</p>
-                <div className="gps-coordinate">GPS: 51.5074° N, 0.1278° W</div>
-              </div>
-            </div>
-          </ScrollReveal>
         </div>
       </section>
     </div>
